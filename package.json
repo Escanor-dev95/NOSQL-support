@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "format": "prettier --write \"mongo/**/src/**/*.ts\" \"valkey/**/src/**/*.ts\""
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
